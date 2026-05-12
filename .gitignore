@@ -1,0 +1,44 @@
+# Editor & IDEs
+.vscode/
+.idea/
+.bolt/
+.project
+.classpath
+.settings/
+*.iml
+*.iws
+
+# Dependencies & Build artifacts
+node_modules/
+dist/
+dist-ssr/
+target/
+.vertx/
+.gradle/
+build/
+bin/
+out/
+.vite/
+
+# System files & Logs
+.DS_Store
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.LSOverride
+Icon
+
+# Environment & Sensitive
+.env
+.env.local
+.env.*.local
+
+# Temporary / SQL Backups
+sql/backup.sql
+sql/export.sql
+!sql/export1.sql
+
+# Empty/duplicate lock files at root
+package-lock.json

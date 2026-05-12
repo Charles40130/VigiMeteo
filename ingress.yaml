@@ -1,0 +1,24 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+metadata:
+  name: vigimeteo-ingress
+  namespace: vigimeteo
+  annotations:
+    cert-manager.io/cluster-issuer: "letsencrypt-prod"
+spec:
+  ingressClassName: nginx
+  tls:
+  - hosts:
+    - MON_DOMAINE
+    secretName: vigimeteo-tls-secret
+  rules:
+  - host: MON_DOMAINE
+    http:
+      paths:
+      - path: /
+        pathType: Prefix
+        backend:
+          service:
+            name: vigimeteo-frontend-service
+            port:
+              number: 80
